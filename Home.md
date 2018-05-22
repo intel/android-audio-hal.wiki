@@ -1,1 +1,1 @@
-Welcome to the Wiki of android-audio-hal.
+Welcome to Wiki of android-audio-hal.
